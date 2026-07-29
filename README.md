@@ -8,7 +8,7 @@ I passionate learning new technologies and building projects.
 Currently improving my skills in programming, software development, and problem solving. I enjoy exploring how things work and turning ideas into real applications.
 
 - Currently focused on: Web Development and Exploring AI
-- Learning: JavaScript, React, PHP, Laravel, Node.js, and Java Spring
+- Learning: JavaScript and Java 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gangsar--rizkiyansah-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/gangsar-rizkiyansah/)
 [![Email](https://img.shields.io/badge/Email-gangsarrizkiyansah754@gmail.com-EA4335?style=flat&logo=gmail)](mailto:gangsarrizkiyansah754@gmail.com)
