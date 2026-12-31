@@ -32,10 +32,14 @@ Currently improving my skills in programming, software development, and problem 
 
 ### Featured Projects
 
-> These are the ones I'd actually walk you through in an interview.
+These are two projects that represent my current journey in building real-world software products.
 
-| Project | Stack | What it does |
-|---------|-------|-------------|
+| Project                                                                                  | Stack                                                                                          | What it does                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| ---------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🍢 [**Beringin Flow AI**](https://github.com/gangsarrz/Beringin-Flow-AI)                 | TypeScript, Next.js, Node.js, Python, FastAPI, PostgreSQL, Docker, Gemini API                  | An integrated real-time order management system built for Sate Beringin Pak Mail, a local food business. It addresses operational problems caused by manually recording WhatsApp pre-orders and on-site transactions. The system uses AI to classify incoming WhatsApp messages and extract structured order information, with staff validation before orders are saved. It also provides real-time kitchen queues, order status tracking, cashier operations, thermal receipt printing, menu management, and sales analytics. Developed as a multidisciplinary capstone project in Asah 2026. |
+| 🚀 [**ARKAVIA Digital Solution**](https://github.com/gangsarrz/ARKAVIA-Digital-Solution) | Next.js 15, TypeScript, Tailwind CSS, PostgreSQL, Supabase, Drizzle ORM, Better Auth, Midtrans | A digital agency platform designed to connect businesses, especially SMEs, with digital solutions. It provides website development packages, social media management services, and consultation for custom requirements. The platform features a service catalog, direct package checkout, customer order management, secure authentication with role-based access, file uploads for project briefs, and integrated payments through Midtrans. Built with a full-stack architecture using Next.js Server Actions, PostgreSQL, and Supabase.                                                    |
+
+---
 
 
 ---
