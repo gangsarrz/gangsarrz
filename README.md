@@ -33,12 +33,11 @@ I enjoy working on products from the ground up: understanding business requireme
   <img src="https://skillicons.dev/icons?i=laravel,flutter,react,nextjs,ts,tailwind,supabase,postgres,docker,firebase,sqlite,py,fastapi,vercel,git&perline=15" alt="Flutter, Dart, React, Next.js, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Appwrite, Firebase, SQLite, Python, FastAPI, Vercel, Git" />
 </p>
 
-- **Languages:** Java, JavaScript, TypeScript, Python
-- **Frontend:** React, Next.js, HTML, CSS, Tailwind CSS
-- **Backend:** Node.js, Express.js, REST APIs
-- **Database:** PostgreSQL, MySQL, Supabase
-- **AI:** LLM Integration, Generative AI, Machine Learning Fundamentals
-- **Tools & Infrastructure:** Git, GitHub, Docker, Linux, VS Code
+- **Mobile:** Flutter, React Native, Expo
+- **Web:** React, Next.js, Typescript, Tailwind CSS
+- **Backend & Database:** Node.js, Express.js, PostgreSQL, MySQL, Supabase, SQL LIte, Midtrans
+- **AI:** LLM Integration, Generative AI, Machine Learning Fundamentals, Fast API
+- **Tools & Infrastructure:** Git, GitHub, Docker, Linux
 
 ### How I Work
 
